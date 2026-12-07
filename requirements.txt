@@ -1,0 +1,12 @@
+# Python 3.10 или 3.11 (для gmdh есть готовые колёса только под эти версии)
+numpy<2          # gmdh 1.0.3 аварийно завершается с NumPy 2.x
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+jupyter
+gmdh==1.0.3      # ЛР6 и Д1
+statsmodels      # Д1: SARIMA
+gplearn          # Д1: символьная регрессия
+# Веб-приложение (Д2) — отдельное окружение, см. web_app/requirements.txt
